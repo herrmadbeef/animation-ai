@@ -38,7 +38,9 @@ from generar_h3 import build_graph, frame_count, render, upload_image  # noqa: E
 
 FPS = 24
 RATE = 48000
-FONT = "C:/Windows/Fonts/segoeuib.ttf"
+# caption font: Segoe UI Bold on Windows, DejaVu Sans Bold elsewhere; IT_SERIES_FONT overrides it
+FONT = os.environ.get("IT_SERIES_FONT", "C:/Windows/Fonts/segoeuib.ttf" if os.name == "nt"
+                      else "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
 WORDS_PER_SEC = 2.5   # relaxed narration pace
 TAIL_SEC = 1.0        # breathing room after the last word
 MAX_EXTRA_SEC = 10    # episodes may run this much past total_duration_sec
