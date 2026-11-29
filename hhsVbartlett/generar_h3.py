@@ -10,6 +10,7 @@ Run with ComfyUI's own Python (it already has PyAV):
 """
 import argparse
 import json
+import os
 import random
 import tempfile
 import time
@@ -22,7 +23,10 @@ import av
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
-OUTPUT_ROOT = Path(r"D:\Comfy-Desktop\ComfyUI-Shared\output")
+# ComfyUI's output folder; COMFYUI_OUTPUT overrides it (e.g. ~/ComfyUI/output on the Linux box)
+OUTPUT_ROOT = Path(os.environ.get(
+    "COMFYUI_OUTPUT",
+    r"D:\Comfy-Desktop\ComfyUI-Shared\output" if os.name == "nt" else Path.home() / "ComfyUI" / "output"))
 
 
 def api(server, path, data=None, headers=None):
