@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1F3A" stop-opacity="0.78"/>
+      <stop offset="0.52" stop-color="#0B1F3A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="background"><image width="1080" height="1920" xlink:href="bg_ep07_tcp-handshake.png" href="bg_ep07_tcp-handshake.png"/></g>
+  <g id="shade"><rect width="1080" height="1920" fill="url(#shade)"/></g>
+  <g id="series-label" font-family="Inter" font-weight="700" text-anchor="middle" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="8" paint-order="stroke">
+    <text x="540" y="365" font-size="52">IT in 30 Seconds</text>
+  </g>
+  <g id="episode-badge">
+    <rect x="360" y="397" width="360" height="130" rx="32" fill="#00D4FF" stroke="#0B1F3A" stroke-width="6"/>
+    <text x="540.0" y="496.0" font-family="Inter" font-weight="900" font-size="92" text-anchor="middle" fill="#0B1F3A">EP. 07</text>
+  </g>
+  <g id="hook" font-family="Inter" font-weight="900" text-anchor="middle" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="24" stroke-linejoin="round" paint-order="stroke">
+    <text x="540" y="656" font-size="114">3 HANDSHAKES</text>
+  </g>
+  <g id="signature-line"><rect x="390" y="708" width="300" height="10" rx="5" fill="#00D4FF"/></g>
+</svg>
